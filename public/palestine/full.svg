@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120" role="img" aria-label="I stand with Palestine">
+  <title>I stand with Palestine</title>
+
+  <!-- Flag stripes: black, white, green -->
+  <rect x="0" y="0" width="80" height="40" fill="#000000"/>
+  <rect x="0" y="40" width="80" height="40" fill="#FFFFFF"/>
+  <rect x="0" y="80" width="80" height="40" fill="#007A3D"/>
+
+  <!-- Red triangle -->
+  <polygon points="0,0 80,60 0,120" fill="#CE1126"/>
+
+  <!-- Divider line -->
+  <line x1="80" y1="0" x2="80" y2="120" stroke="#00000022" stroke-width="0.5"/>
+
+  <!-- Badge body background -->
+  <rect x="80" y="0" width="240" height="120" fill="#1a1a1a"/>
+
+  <!-- Subtle top highlight -->
+  <rect x="80" y="0" width="240" height="1" fill="#ffffff18"/>
+
+  <!-- Text: I STAND WITH -->
+  <text
+    x="200"
+    y="52"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="13"
+    font-weight="400"
+    letter-spacing="3"
+    fill="#cccccc"
+  >I STAND WITH</text>
+
+  <!-- Text: PALESTINE -->
+  <text
+    x="200"
+    y="82"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="26"
+    font-weight="700"
+    letter-spacing="2"
+    fill="#ffffff"
+  >PALESTINE</text>
+</svg>
